@@ -1,0 +1,18 @@
+title: "Tugbell Accessibility statement"
+description: "Public, version-controlled accessibility statement for Tugbell, maintained by Ariel Tyson."
+url: "https://arieltyson.github.io"
+baseurl: "/tugbell-accessibility"
+repository_url: "https://github.com/arieltyson/tugbell-accessibility"
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE
+  - SECURITY.md
+  - ACCESSIBILITY.md
+  - ACCESSIBILITY_STATEMENT.md
+  - KNOWN_ISSUES.md
